@@ -23,16 +23,14 @@ Some examples:
 
 
 
-
-
 # Official Images
 
-| Image Name | PreInstalled Tools| DockerHub Link | Docker latest image name | Supported Cloud provider | 
-|-|-|-|-|-|
-| kitchensink| Terraform <br/> Cloudformation <br/> Ansible <br/> Helm <br/> Kubectl <br/> AWS CLI| | bitovi/bitops:2.0.0-kitchensink | AWS |
-| | | | | |
-| a-terraform | Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-a-terraform | AWS |
-| a-ansible   | Ansible <br/> AWS CLI | | bitovi/bitops:2.0.0-a-ansible | AWS |
-| a-helm      | Helm <br/> Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-a-helm | AWS |
-| | | | | |
-| base <TBD> | BitOps source | | bitovi/bitops:2.0.0-base | - | 
+| Image Name | PreInstalled Tools| DockerHub Link | Docker latest image name | Supported Cloud provider | Mirror image tags |
+|-|-|-|-|-|-|
+| TBD | Terraform <br/> Cloudformation <br/> Ansible <br/> Helm <br/> Kubectl <br/> AWS CLI| | bitovi/bitops:2.0.0-kitchensink | AWS | latest <br/> 2.0.0 |
+| | | | | | |
+| aws-terraform | Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-terraform | AWS | |
+| aws-ansible   | Ansible <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-ansible | AWS | |
+| aws-helm      | Helm <br/> Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-helm | AWS | |
+| | | | | | |
+| base | BitOps source | | bitovi/bitops:2.0.0-base | - | |
