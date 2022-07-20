@@ -34,4 +34,4 @@ The Github wiki should be tailored to provide development information / standard
 
 
 ### Confluence
-Confluence will be used for internal tracking, however, consider that with confluence; "use less over time in favor of public discussion and awareness"
+Bitovi's Confluence will be used for internal tracking and discussions, however, consider that with confluence; "use less over time in favor of public discussion and awareness"
