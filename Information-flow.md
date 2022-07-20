@@ -4,10 +4,10 @@ Conversation and information follows streams in order to make them accessible an
 
 ### Slack
 #### Internal Slack
-Internal slack only for client based bitops discussions
+Internal Bitovi Slack only for Bitovi client based BitOps discussions.
 
 #### Community Slack
-The Bitovi community slack is for our day to day activities, such as;
+The [Bitovi Community Slack](https://www.bitovi.com/community/slack) is for our day to day activities, such as;
 
 - PR reviews
 - questions about implementation, errors, etc
@@ -16,7 +16,7 @@ The Bitovi community slack is for our day to day activities, such as;
 
 ### Github
 #### Discussions
-Github discussions are for ideas that the community are interested in and want to pursue
+[Github discussions](https://github.com/bitovi/bitops/discussions) are for ideas that the community are interested in and want to pursue
 
 **Considerations when creating a discussion**
 - create a discussion and then provide the link in the community slack to ask for feedback
