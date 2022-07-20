@@ -27,7 +27,7 @@ Some examples:
 
 | Image Name | PreInstalled Tools| DockerHub Link | Docker latest image name | Supported Cloud provider | Mirror image tags |
 |-|-|-|-|-|-|
-| TBD | Terraform <br/> Cloudformation <br/> Ansible <br/> Helm <br/> Kubectl <br/> AWS CLI| | bitovi/bitops:2.0.0-kitchensink | AWS | latest <br/> 2.0.0 |
+| TBD | Terraform <br/> Cloudformation <br/> Ansible <br/> Helm <br/> Kubectl <br/> AWS CLI| | bitovi/bitops:2.0.0-kitchensink | AWS | 2.0.0-latest |
 | | | | | | |
 | aws-terraform | Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-terraform | AWS | |
 | aws-ansible   | Ansible <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-ansible | AWS | |
