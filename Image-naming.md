@@ -34,3 +34,7 @@ Some examples:
 | aws-helm      | Helm <br/> Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-helm | AWS | |
 | | | | | | |
 | base | BitOps source | | bitovi/bitops:2.0.0-base | - | |
+
+
+# Requesting a new official image
+TODO
