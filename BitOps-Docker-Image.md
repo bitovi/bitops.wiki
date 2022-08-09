@@ -46,7 +46,7 @@ For sake of example, assume that `2.0.0` is the latest stable BitOps version.
 
 | Image Name | PreInstalled Tools| DockerHub Link | Docker latest image name | Supported Cloud provider | Mirror image tags |
 |-|-|-|-|-|-|
-| TBD | Terraform <br/> Cloudformation <br/> Ansible <br/> Helm <br/> Kubectl <br/> AWS CLI| | bitovi/bitops:2.0.0-omnibus | AWS | latest |
+| omnibus | Terraform <br/> Cloudformation <br/> Ansible <br/> Helm <br/> Kubectl <br/> AWS CLI| | bitovi/bitops:2.0.0-omnibus | AWS | latest |
 | | | | | | |
 | aws-terraform | Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-terraform | AWS | |
 | aws-ansible   | Ansible <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-ansible | AWS | |
