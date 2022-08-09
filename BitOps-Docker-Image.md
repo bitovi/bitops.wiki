@@ -44,7 +44,7 @@ For sake of example, assume that `2.0.0` is the latest stable BitOps version.
 
 ## Official Images
 
-| Image Name | PreInstalled Tools| Docker image name | Supported Cloud provider | Additional stable image tags | Development image tags (main branch) |
+| Image Name | PreInstalled Tools| Docker image name | Supported Cloud provider | Additional stable image tags | Development image tags (`main` branch) |
 |-|-|-|-|-|-|
 | omnibus | Terraform <br/> Cloudformation <br/> Ansible <br/> Helm <br/> Kubectl <br/> AWS CLI| `bitovi/bitops:2.0.0-omnibus` | AWS | `latest` <br/> `2.0.0` | `dev` |
 | | | | | | | | 
