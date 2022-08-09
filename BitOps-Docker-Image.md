@@ -31,7 +31,8 @@ To clear up any potential confusion regarding the versioning of the [`bitovi/bit
 For sake of example, assume that `2.0.0` is the latest stable BitOps version.
 | Image:Tag | BitOps Version | Description |
 |-----------|--------------------|-------------|
-| bitops:dev | current development (unreleased) version | Changes merged to the repository `main` branch will result in a new image being deployed on every push. |
+| bitops:base-dev | current development (unreleased) base (no plugins) | Changes merged to the repository `main` branch will result in a new image being deployed on every push. |
+| bitops:dev | current development (unreleased) `omnibus` version (recommended plugins) | Changes merged to the repository `main` branch will result in a new image being deployed on every push. |
 | bitops:latest | 2.0.0 (latest stable version of BitOps) | This Docker tag is updated when there is a new [BitOps release](https://github.com/bitovi/bitops/releases). |
 | bitops:2.0.0 | 2.0.0 | Was deployed based on a recent `v2.0.0` BitOps release. Immutable now. |
 | bitops:1.0.18 | 1.0.18 | Was deployed based on a recent `v1.0.18` release. Immutable now. |
