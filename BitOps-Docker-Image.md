@@ -52,7 +52,7 @@ For sake of example, assume that `2.0.0` is the latest stable BitOps version.
 | aws-ansible   | Ansible <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-ansible | AWS | |
 | aws-helm      | Helm <br/> Terraform <br/> AWS CLI | | bitovi/bitops:2.0.0-aws-helm | AWS | |
 | | | | | | |
-| base | BitOps source | | bitovi/bitops:2.0.0-base | - | |
+| base | BitOps source | | bitovi/bitops:2.0.0-base | - | base |
 
 
 ## Requesting a new official image
