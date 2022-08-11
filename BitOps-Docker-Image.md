@@ -16,10 +16,15 @@ BitOps uses the image pattern:
 
 Some examples:
 
+    bitops:dev
+    bitops:dev-base
+    bitops:dev-terraform1.2
+    bitops:latest
+    bitops:latest-base
+    bitops:latest-terraform1.2
     bitops:2.0.0
     bitops:2.0.0-terraform1.2
-    bitops:2.0.0-kitchensink
-    bitops:2.0.0-kitchensink3.1
+    bitops:2.0.0-base
 
 ## Versioning
 * An image with a version tag equal to a [semver](https://semver.org) (e.g. `2.0.0`) is immutable.
