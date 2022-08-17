@@ -1,1 +1,1 @@
-Moved to https://bitovi.github.io/bitops/versioning/
+The stabilized versioning is now moved to the official docs: https://bitovi.github.io/bitops/versioning/
